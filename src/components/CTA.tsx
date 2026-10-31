@@ -152,7 +152,7 @@ export default function CTA() {
                       name="source"
                       value={form.source}
                       onChange={(e) => setForm({ ...form, source: e.target.value })}
-                      className="w-full rounded-xl border border-white/10 bg-[#162235] px-4 py-3 text-sm text-white focus:border-[#D4A94B]/50 focus:outline-none transition-colors"
+                      className="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white focus:border-[#D4A94B]/50 focus:outline-none focus:bg-white/8 appearance-none transition-colors"
                     >
                       <option value="">Wybierz (opcjonalnie)</option>
                       <option>Google</option>

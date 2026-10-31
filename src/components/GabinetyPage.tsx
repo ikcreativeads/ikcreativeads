@@ -291,7 +291,7 @@ export default function GabinetyPage() {
           </h2>
           <div className="mt-8 max-w-3xl space-y-3">
             {FAQ.map((item) => (
-              <details key={item.q} className="group rounded-2xl border border-white/8 bg-[#162235]/60 p-5">
+              <details key={item.q} className="group rounded-3xl border border-white/8 bg-[#162235]/60 p-6">
                 <summary className="cursor-pointer list-none font-bold text-white marker:hidden">
                   {item.q}
                 </summary>
