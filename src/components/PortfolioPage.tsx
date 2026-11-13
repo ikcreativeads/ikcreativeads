@@ -109,6 +109,14 @@ const ALL_ITEMS: PortfolioItem[] = [
     industry: "mechanik",
     result: "Auto, ludzie i robota na hali",
   },
+  {
+    id: "bercik-wiazki",
+    type: "youtube",
+    videoId: "aYoVFdJ5oVA",
+    title: "Bercik Garage — wiązki elektryczne",
+    industry: "mechanik",
+    result: "Pasja do motoryzacji na ekranie",
+  },
 ];
 
 /* ─── Typ embeda w modalu ─── */
