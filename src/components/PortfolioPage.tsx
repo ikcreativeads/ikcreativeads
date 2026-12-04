@@ -2,7 +2,7 @@
 
 import { useState, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Play, X, ArrowLeft, Phone, ArrowRight, VideoOff, ChevronLeft, ChevronRight } from "lucide-react";
+import { Play, X, ArrowLeft, Phone, ArrowRight, VideoOff, ChevronLeft, ChevronRight, Settings } from "lucide-react";
 import Container from "./ui/Container";
 import YouTubeEmbed from "./ui/YouTubeEmbed";
 
@@ -441,7 +441,7 @@ export default function PortfolioPage() {
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </a>
                 <p className="mt-3 text-center text-[11px] text-white/35">
-                  ⚙️ Dla najlepszej jakości kliknij ikonę ustawień w odtwarzaczu i wybierz <span className="text-white/55">1080p</span>
+                  <Settings className="mr-1 inline h-3 w-3 align-[-2px]" aria-hidden="true" />Dla najlepszej jakości kliknij ikonę ustawień w odtwarzaczu i wybierz <span className="text-white/55">1080p</span>
                 </p>
               </div>
             </motion.div>

@@ -2,12 +2,17 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Check, Star, Clapperboard, Camera, ArrowRight, ArrowLeft, X, ChevronRight } from "lucide-react";
+import {
+  Check, Star, Clapperboard, Camera, ArrowRight, ArrowLeft, X, ChevronRight,
+  Video, Zap, Store, Users, ShoppingBag, Building2, Sprout, Crown, Sparkles, Clock, Trophy, Handshake, FileText,
+} from "lucide-react";
 import Container from "./ui/Container";
+import IconTile, { type IconType } from "./ui/IconTile";
+import DroneIcon from "./ui/DroneIcon";
 
 const jednorazowe = [
   {
-    icon: "📷",
+    icon: Video,
     name: "Rolka reklamowa",
     desc: "do 60 sek. — nagranie + montaż",
     price: "200 zł",
@@ -20,7 +25,7 @@ const jednorazowe = [
     ],
   },
   {
-    icon: "🚁",
+    icon: DroneIcon,
     name: "Rolka z dronem",
     desc: "do 60 sek. — nagranie + dron + montaż",
     price: "250 zł",
@@ -33,7 +38,7 @@ const jednorazowe = [
     ],
   },
   {
-    icon: "🎯",
+    icon: Zap,
     name: "Przelot FPV",
     desc: "przelot przez Twój lokal jednym ujęciem",
     price: "499 zł",
@@ -49,7 +54,7 @@ const jednorazowe = [
 
 const fotografia = [
   {
-    icon: "🏢",
+    icon: Store,
     name: "Zdjęcia lokalu / biura",
     desc: "wnętrza, recepcja, sale — do 20 zdjęć",
     price: "120 zł",
@@ -62,7 +67,7 @@ const fotografia = [
     ],
   },
   {
-    icon: "👥",
+    icon: Users,
     name: "Zdjęcia pracowników",
     desc: "portrety, zdjęcia przy pracy — do 20 zdjęć",
     price: "120 zł",
@@ -75,7 +80,7 @@ const fotografia = [
     ],
   },
   {
-    icon: "🛍️",
+    icon: ShoppingBag,
     name: "Zdjęcia produktów",
     desc: "na białym tle lub w aranżacji — do 20 szt.",
     price: "150 zł",
@@ -88,7 +93,7 @@ const fotografia = [
     ],
   },
   {
-    icon: "🏗️",
+    icon: Building2,
     name: "Zdjęcia zewnętrzne firmy",
     desc: "elewacja, parking, otoczenie — do 15 zdjęć",
     price: "100 zł",
@@ -101,7 +106,7 @@ const fotografia = [
     ],
   },
   {
-    icon: "🚁",
+    icon: DroneIcon,
     name: "Zdjęcia z drona",
     desc: "widok z powietrza — do 15 zdjęć",
     price: "100 zł",
@@ -118,7 +123,7 @@ const fotografia = [
 const plans = [
   {
     name: "Widoczność",
-    icon: "🌱",
+    icon: Sprout,
     highlight: false,
     price: "699",
     savings: "Zamiast 800 zł — oszczędzasz 101 zł",
@@ -133,7 +138,7 @@ const plans = [
   },
   {
     name: "Wzrost",
-    icon: "⭐",
+    icon: Star,
     highlight: true,
     price: "1199",
     savings: "Zamiast 1600 zł — oszczędzasz 401 zł",
@@ -148,7 +153,7 @@ const plans = [
   },
   {
     name: "Partner",
-    icon: "👑",
+    icon: Crown,
     highlight: false,
     price: "1799",
     savings: "Zamiast 2800 zł — oszczędzasz 1001 zł",
@@ -164,13 +169,13 @@ const plans = [
 ];
 
 const bottomFeatures = [
-  { icon: "✨", text: "Retusz i obróbka zdjęć zawsze w cenie" },
-  { icon: "⏱️", text: "Realizacja do 48h" },
-  { icon: "🏆", text: "Pierwsza rolka z gwarancją satysfakcji" },
-  { icon: "🤝", text: "Ceny do negocjacji przy dłuższej współpracy" },
+  { icon: Sparkles, text: "Retusz i obróbka zdjęć zawsze w cenie" },
+  { icon: Clock, text: "Realizacja do 48h" },
+  { icon: Trophy, text: "Pierwsza rolka z gwarancją satysfakcji" },
+  { icon: Handshake, text: "Ceny do negocjacji przy dłuższej współpracy" },
 ];
 
-type Item = { icon: string; name: string; desc: string; price: string; details: string[] };
+type Item = { icon: IconType; name: string; desc: string; price: string; details: string[] };
 
 export default function CennikPage() {
   const [modal, setModal] = useState<Item | null>(null);
@@ -222,7 +227,7 @@ export default function CennikPage() {
                 >
                   <div className="flex items-start justify-between gap-4 mb-4">
                     <div className="flex items-start gap-4">
-                      <span className="text-2xl">{item.icon}</span>
+                      <IconTile icon={item.icon} />
                       <div>
                         <p className="font-bold text-white">{item.name}</p>
                         <p className="text-sm text-white/50 mt-0.5">{item.desc}</p>
@@ -262,7 +267,7 @@ export default function CennikPage() {
                 >
                   <div className="flex items-start justify-between gap-3 mb-4">
                     <div className="flex items-start gap-3">
-                      <span className="text-xl">{item.icon}</span>
+                      <IconTile icon={item.icon} size="sm" />
                       <div>
                         <p className="font-semibold text-white text-sm">{item.name}</p>
                         <p className="text-xs text-white/45 mt-0.5 leading-relaxed">{item.desc}</p>
@@ -294,7 +299,7 @@ export default function CennikPage() {
 
         {/* Info abonament */}
         <div className="reveal mb-10 flex items-start gap-4 rounded-2xl border border-[#D4A94B]/25 bg-[#D4A94B]/6 p-5">
-          <span className="text-2xl shrink-0">📋</span>
+          <IconTile icon={FileText} />
           <div>
             <p className="font-bold text-white text-sm mb-1">Umowa na minimum 3 miesiące</p>
             <p className="text-sm text-white/55 leading-relaxed">
@@ -325,7 +330,7 @@ export default function CennikPage() {
               )}
 
               <div className="flex items-center gap-3 mb-6">
-                <span className="text-2xl">{plan.icon}</span>
+                <IconTile icon={plan.icon} />
                 <h3 className="text-lg font-bold text-white">{plan.name}</h3>
               </div>
 
@@ -335,7 +340,8 @@ export default function CennikPage() {
               </div>
 
               <div className="mb-3 inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] font-semibold text-white/45">
-                📋 Abonament · min. 3 miesiące
+                <FileText className="h-3 w-3" aria-hidden="true" />
+                Abonament · min. 3 miesiące
               </div>
 
               <p className="text-xs text-[#D4A94B]/70 font-medium mb-4">{plan.savings}</p>
@@ -416,7 +422,7 @@ export default function CennikPage() {
               className="reveal flex items-center gap-3 rounded-2xl border border-white/8 bg-[#162235]/40 px-5 py-4"
               style={{ transitionDelay: `${i * 100}ms` }}
             >
-              <span className="text-xl">{f.icon}</span>
+              <IconTile icon={f.icon} size="sm" />
               <p className="text-sm text-white/65">{f.text}</p>
             </div>
           ))}
@@ -448,7 +454,10 @@ export default function CennikPage() {
                 onClick={(e) => e.stopPropagation()}
               >
                 <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#D4A94B]/80 to-transparent" />
-                <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-[#D4A94B]/8 to-transparent pointer-events-none" />
+                <div
+                  className="absolute inset-0 pointer-events-none"
+                  style={{ background: "radial-gradient(120% 45% at 50% 0%, rgba(212,169,75,0.10) 0%, rgba(212,169,75,0.04) 45%, rgba(212,169,75,0) 100%)" }}
+                />
 
                 <button
                   onClick={() => setModal(null)}
@@ -459,7 +468,7 @@ export default function CennikPage() {
 
                 <div className="relative p-8">
                   <div className="flex items-center gap-4 mb-4">
-                    <span className="text-3xl">{modal.icon}</span>
+                    <IconTile icon={modal.icon} size="lg" />
                     <div>
                       <h2 className="text-xl font-extrabold text-white">{modal.name}</h2>
                       <p className="text-sm text-white/50 mt-0.5">{modal.desc}</p>

@@ -1,11 +1,12 @@
-import { Check, Star, ArrowRight } from "lucide-react";
+import { Check, Star, ArrowRight, Sprout, Crown } from "lucide-react";
 import Container from "./ui/Container";
+import IconTile from "./ui/IconTile";
 import SectionHeading from "./ui/SectionHeading";
 
 const plans = [
   {
     name: "Widoczność",
-    icon: "🌱",
+    icon: Sprout,
     highlight: false,
     price: "699",
     period: "/ miesiąc",
@@ -21,7 +22,7 @@ const plans = [
   },
   {
     name: "Wzrost",
-    icon: "⭐",
+    icon: Star,
     highlight: true,
     price: "1199",
     period: "/ miesiąc",
@@ -37,7 +38,7 @@ const plans = [
   },
   {
     name: "Partner",
-    icon: "👑",
+    icon: Crown,
     highlight: false,
     price: "1799",
     period: "/ miesiąc",
@@ -72,7 +73,7 @@ function PlanCard({ plan, index }: { plan: typeof plans[number]; index: number }
       )}
 
       <div className="flex items-center gap-3 mb-5">
-        <span className="text-2xl">{plan.icon}</span>
+        <IconTile icon={plan.icon} />
         <h3 className="text-lg font-bold text-white">{plan.name}</h3>
       </div>
 

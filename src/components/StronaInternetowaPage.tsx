@@ -13,8 +13,12 @@ import {
   ShieldCheck,
   Palette,
   X,
+  AppWindow,
+  Building2,
+  ShoppingCart,
 } from "lucide-react";
 import Container from "./ui/Container";
+import IconTile from "./ui/IconTile";
 
 type Feature = {
   icon: React.ElementType;
@@ -94,7 +98,7 @@ const features: Feature[] = [
 
 const packages = [
   {
-    icon: "🪟",
+    icon: AppWindow,
     name: "Landing Page",
     desc: "Jedna mocna strona sprzedażowa",
     price: "od 699 zł",
@@ -109,7 +113,7 @@ const packages = [
     ],
   },
   {
-    icon: "🏢",
+    icon: Building2,
     name: "Strona firmowa",
     desc: "Pełna wizytówka Twojej firmy",
     price: "od 1 299 zł",
@@ -125,7 +129,7 @@ const packages = [
     ],
   },
   {
-    icon: "🛒",
+    icon: ShoppingCart,
     name: "Sklep internetowy",
     desc: "Sprzedawaj online 24/7",
     price: "od 2 499 zł",
@@ -258,7 +262,7 @@ export default function StronaInternetowaPage() {
               )}
 
               <div className="flex items-center gap-3 mb-6">
-                <span className="text-2xl">{pkg.icon}</span>
+                <IconTile icon={pkg.icon} />
                 <div>
                   <h3 className="text-lg font-bold text-white">{pkg.name}</h3>
                   <p className="text-xs text-white/45">{pkg.desc}</p>
