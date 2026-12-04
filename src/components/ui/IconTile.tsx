@@ -15,7 +15,7 @@ export default function IconTile({ icon: Icon, size = "md" }: { icon: IconType; 
       className={`flex shrink-0 items-center justify-center border border-[#D4A94B]/20 bg-[#D4A94B]/10 ${s.tile}`}
       aria-hidden="true"
     >
-      <Icon className={`${s.icon} text-[#D4A94B]`} strokeWidth={1.75} />
+      <Icon className={`${s.icon} text-white`} strokeWidth={1.75} />
     </span>
   );
 }

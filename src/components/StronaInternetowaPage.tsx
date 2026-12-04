@@ -219,7 +219,7 @@ export default function StronaInternetowaPage() {
               style={{ transitionDelay: `${i * 80}ms` }}
             >
               <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-[#D4A94B]/10 border border-[#D4A94B]/20 group-hover:bg-[#D4A94B]/20 transition-colors">
-                <f.icon className="h-5 w-5 text-[#D4A94B]" />
+                <f.icon className="h-5 w-5 text-white" />
               </div>
               <h3 className="font-bold text-white mb-1.5">{f.title}</h3>
               <p className="text-sm text-white/50 leading-relaxed">{f.desc}</p>
@@ -435,7 +435,7 @@ export default function StronaInternetowaPage() {
 
                 <div className="relative p-8">
                   <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[#D4A94B]/10 border border-[#D4A94B]/20">
-                    <activeFeature.icon className="h-6 w-6 text-[#D4A94B]" />
+                    <activeFeature.icon className="h-6 w-6 text-white" />
                   </div>
                   <h2 className="text-xl font-extrabold text-white mb-2">{activeFeature.title}</h2>
                   <p className="text-sm text-white/50 mb-6">{activeFeature.desc}</p>

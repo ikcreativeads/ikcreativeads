@@ -72,7 +72,7 @@ export default function ServiceModal({ service, onClose }: Props) {
                 <div className="flex items-center gap-4 mb-2">
                   <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-[#D4A94B]/25 bg-[#D4A94B]/8">
                     {service.icon && (
-                      <service.icon className="h-6 w-6 text-[#D4A94B]" strokeWidth={1.75} />
+                      <service.icon className="h-6 w-6 text-white" strokeWidth={1.75} />
                     )}
                   </div>
                   <h2 className="text-2xl font-extrabold text-white leading-tight">

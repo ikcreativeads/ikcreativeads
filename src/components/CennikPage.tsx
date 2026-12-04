@@ -209,7 +209,7 @@ export default function CennikPage() {
         <div className="mb-16">
           <div className="reveal flex items-center gap-3 mb-8">
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#D4A94B]/10 border border-[#D4A94B]/20">
-              <Clapperboard className="h-5 w-5 text-[#D4A94B]" />
+              <Clapperboard className="h-5 w-5 text-white" />
             </div>
             <h2 className="text-2xl font-bold text-white">Rolki reklamowe</h2>
           </div>
@@ -249,7 +249,7 @@ export default function CennikPage() {
         <div className="mb-20">
           <div className="reveal flex items-center gap-3 mb-8">
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#D4A94B]/10 border border-[#D4A94B]/20">
-              <Camera className="h-5 w-5 text-[#D4A94B]" />
+              <Camera className="h-5 w-5 text-white" />
             </div>
             <h2 className="text-2xl font-bold text-white">Fotografia firmowa</h2>
           </div>
