@@ -32,6 +32,19 @@ const jednorazowe = [
       "Format pionowy 9:16 pod social media",
     ],
   },
+  {
+    icon: "🎯",
+    name: "Przelot FPV",
+    desc: "przelot przez Twój lokal jednym ujęciem",
+    price: "499 zł",
+    details: [
+      "Przelot dronem FPV z wejściem z zewnątrz i przez wnętrze",
+      "Do 2 godzin lotów na miejscu, aż wyjdzie dobre ujęcie",
+      "Montaż, muzyka i korekcja koloru",
+      "Wersja pionowa 9:16 (do 60 sek.) i pozioma 16:9",
+      "Operator zarejestrowany w ULC, uprawnienia A1/A3, ubezpieczenie OC",
+    ],
+  },
 ];
 
 const fotografia = [
@@ -196,7 +209,7 @@ export default function CennikPage() {
             <h2 className="text-2xl font-bold text-white">Rolki reklamowe</h2>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-2 max-w-2xl">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {jednorazowe.map((item, i) => (
               <div
                 key={item.name}
@@ -360,9 +373,10 @@ export default function CennikPage() {
           style={{ transitionDelay: "150ms" }}
         >
           <p className="text-xs font-bold tracking-[0.18em] text-[#D4A94B] uppercase mb-4">Dodatki do pakietów</p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
             {[
               ["Ujęcie z drona", "200 zł"],
+              ["Przelot FPV", "499 zł"],
               ["Dodatkowa rolka poza pakietem", "250 zł"],
               ["Dodatkowa sesja zdjęciowa", "250 zł"],
               ["Film wizerunkowy 60–90s", "od 600 zł"],

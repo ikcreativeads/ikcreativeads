@@ -98,6 +98,16 @@ export default function JsonLd() {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
+            "name": "Przelot FPV",
+            "description": "Przelot dronem FPV przez lokal jednym ujęciem — z zewnątrz i przez wnętrze. Montaż, muzyka, wersja 9:16 i 16:9.",
+          },
+          "price": "499",
+          "priceCurrency": "PLN",
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
             "name": "Pakiet Starter",
             "description": "4 rolki reklamowe miesięcznie — nagranie, montaż, gotowe pliki do publikacji na FB, IG i TikTok.",
           },

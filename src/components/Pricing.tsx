@@ -180,9 +180,10 @@ export default function Pricing() {
           <p className="text-xs font-bold tracking-[0.18em] text-[#D4A94B] uppercase mb-4">
             Dodatki do pakietów
           </p>
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
             {[
               ["Ujęcie z drona", "200 zł"],
+              ["Przelot FPV", "499 zł"],
               ["Dodatkowa rolka poza pakietem", "250 zł"],
               ["Dodatkowa sesja zdjęciowa", "250 zł"],
               ["Film wizerunkowy 60–90s", "od 600 zł"],
