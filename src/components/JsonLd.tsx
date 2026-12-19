@@ -108,6 +108,20 @@ export default function JsonLd() {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
+            "name": "Prowadzenie profilu w social mediach",
+            "description": "Prowadzenie profilu na Facebooku, Instagramie lub TikToku — publikacja postów i rolek. Zakres do ustalenia.",
+          },
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": "200",
+            "priceCurrency": "PLN",
+            "unitText": "miesiąc",
+          },
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
             "name": "Pakiet Starter",
             "description": "4 rolki reklamowe miesięcznie — nagranie, montaż, gotowe pliki do publikacji na FB, IG i TikTok.",
           },

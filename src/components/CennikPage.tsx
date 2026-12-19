@@ -396,6 +396,24 @@ export default function CennikPage() {
           </div>
         </div>
 
+        {/* Social media */}
+        <div
+          className="reveal mb-4 rounded-2xl border border-[#D4A94B]/25 bg-gradient-to-r from-[#D4A94B]/8 to-transparent p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
+          style={{ transitionDelay: "150ms" }}
+        >
+          <div>
+            <p className="text-xs font-bold tracking-[0.18em] text-[#D4A94B] uppercase mb-1">Usługa dodatkowa</p>
+            <p className="text-base font-bold text-white">Prowadzenie profilu w social mediach</p>
+            <p className="text-sm text-white/55 mt-1">
+              Facebook, Instagram, TikTok · Publikacja postów i rolek · Zakres do ustalenia
+            </p>
+          </div>
+          <div className="shrink-0 text-left sm:text-right">
+            <p className="text-2xl font-black text-gold-gradient">od 200 zł</p>
+            <p className="text-xs text-white/40">/ miesiąc · zakres do ustalenia</p>
+          </div>
+        </div>
+
         {/* Meta Ads */}
         <div
           className="reveal mb-10 rounded-2xl border border-[#D4A94B]/25 bg-gradient-to-r from-[#D4A94B]/8 to-transparent p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
@@ -408,7 +426,7 @@ export default function CennikPage() {
               Kampanie na Facebooku i Instagramie · Targetowanie lokalne (Dębica i okolice) · Twoje rolki docierają do realnych klientów · Raport: zasięg, kliknięcia, efekty
             </p>
           </div>
-          <div className="shrink-0 text-right">
+          <div className="shrink-0 text-left sm:text-right">
             <p className="text-2xl font-black text-gold-gradient">od 490 zł</p>
             <p className="text-xs text-white/40">/ miesiąc + budżet reklamowy</p>
           </div>
